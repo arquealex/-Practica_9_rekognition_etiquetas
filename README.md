@@ -1,0 +1,1 @@
+# -Practica_9_rekognition_etiquetas
